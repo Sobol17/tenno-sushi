@@ -1,0 +1,20 @@
+<div class="account-title"><h1 id="member-title">Мой профиль</h1></div>
+<div class="account-layout">
+<aside class="account-side">
+<div class="account-identity"><span class="account-avatar" data-icon="roll"></span><div><strong id="account-name">Гость Tenno</strong><small>Профиль на этом устройстве</small></div></div>
+<button type="button" class="side-toggle" aria-expanded="false" aria-controls="account-links"><span id="side-current">Личные данные</span><span data-icon="chev"></span></button>
+<nav id="account-links" aria-label="Разделы профиля">
+<a href="#personal" data-section="personal" aria-current="page"><span data-icon="profile"></span>Личные данные</a>
+<a href="#history" data-section="history"><span data-icon="history"></span>История</a>
+<a href="#favorite" data-section="favorite"><span data-icon="heart"></span>Мой набор</a>
+<a href="#offers" data-section="offers"><span data-icon="tag"></span>Предложения для вас</a>
+<a href="#settings" data-section="settings"><span data-icon="sliders"></span>Настройки получения</a>
+<button class="account-exit" data-member="exit"><span data-icon="exit"></span>Выйти</button>
+</nav></aside>
+<div class="account-main">
+<section data-pane="personal"><h2 tabindex="-1">Личные данные</h2><p class="pane-note">Так к вам можно обращаться при заказе.</p><form id="personal-form" class="profile-form"><label for="guest-name">Ваше имя</label><input id="guest-name" maxlength="60" autocomplete="given-name" placeholder="Как к вам обращаться"><button class="btn red" type="submit">Сохранить имя</button><p class="form-status" role="status"></p></form></section>
+<section data-pane="history" hidden><h2 tabindex="-1">История</h2><p class="pane-note">Списки, которые вы подготовили для оператора</p><div id="member-history"></div></section>
+<section data-pane="favorite" hidden><h2 tabindex="-1">Мой набор</h2><p class="pane-note">Любимые блюда для повторного заказа</p><div class="member-feature"><div class="member-copy"><h3>Любимое вместе</h3><p id="set-summary"></p><div id="set-actions"></div></div><img class="bento-art" alt="" src="/img/bento.svg"></div></section>
+<section data-pane="offers" hidden><h2 tabindex="-1">Предложения для вас</h2><p class="pane-note">Акции Tenno с учётом вашей корзины и способа получения</p><div class="account-offers"><article><div><h3>Скидка 10% на самовывоз</h3><p id="pickup-offer"></p><a class="under" href="#settings" data-section="settings">Выбрать точку</a></div><img src="/img/bag.webp" alt=""></article><article><div><h3>Ролл в подарок</h3><p id="gift-offer"></p><button class="under" data-action="gift">Условия акции</button></div><img src="/img/caesar.webp" alt=""></article></div></section>
+<section data-pane="settings" hidden><h2 tabindex="-1">Настройки получения</h2><p class="pane-note">Сохранённые город, точка и адрес подставятся при оформлении.</p><form id="delivery-prefs" class="profile-form"><div id="profile-fields"></div><label for="guest-address">Адрес доставки</label><input id="guest-address" maxlength="250" autocomplete="street-address" placeholder="Улица, дом, квартира"><button class="btn red" type="submit">Сохранить настройки</button><p class="form-status" role="status"></p></form></section>
+</div></div>
